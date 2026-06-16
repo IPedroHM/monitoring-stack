@@ -49,4 +49,4 @@ docker-compose ps
 Após subir a stack, importe o dashboard Node Exporter Full (ID: 1860) no Grafana apontando para o Prometheus como data source.
 
 ## Preview
-![Dashboard](Screenshot.png)
+![Dashboard](screenshot.jpg)
