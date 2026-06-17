@@ -29,6 +29,10 @@ Pré-requisitos: Docker e Docker Compose instalados.
 git clone https://github.com/IPedroHM/monitoring-stack.git
 cd monitoring-stack
 
+# Criar o arquivo .env com a senha do Grafana
+cp .env.example .env
+# Edite .env e defina uma senha forte para GF_SECURITY_ADMIN_PASSWORD
+
 # Subir a stack
 docker-compose up -d
 
@@ -38,11 +42,11 @@ docker-compose ps
 
 ## Acessos
 
-| Serviço | URL | Credenciais |
+| Serviço | URL | Notas |
 |---|---|---|
-| Grafana | http://localhost:3000 | admin / admin123 |
-| Prometheus | http://localhost:9090 | - |
-| Node Exporter | http://localhost:9100/metrics | - |
+| Grafana | http://localhost:3000 | Usuário `admin`, senha definida em `.env` |
+| Prometheus | http://localhost:9090 | Acessível apenas via localhost |
+| Node Exporter | http://localhost:9100/metrics | Acessível apenas via localhost |
 
 ## Dashboard
 
